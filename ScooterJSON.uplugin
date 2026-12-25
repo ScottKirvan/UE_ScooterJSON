@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.0.0",
+	"FriendlyName": "Scooter JSON",
+	"Description": "Blueprint nodes for JSON and text files, for the editor and packaged games",
+	"Category": "Blueprints",
+	"CreatedBy": "Scott Kirvan",
+	"CreatedByURL": "https://www.skvfx.com",
+	"DocsURL": "https://github.com/ScottKirvan/UE_ScooterJSON",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/ScottKirvan/UE_ScooterJSON/issues",
+	"CanContainContent": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ScooterJSON",
+			"Type": "RuntimeAndProgram",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux",
+				"Android"
+			]
+		}
+	],
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false
+}

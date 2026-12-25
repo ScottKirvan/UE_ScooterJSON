@@ -1,30 +1,30 @@
-# UE_ScotterJSON [![starline](https://raw.githubusercontent.com/ScottKirvan/UE_ScotterJSON/refs/heads/starlines/ScottKirvan/UE_ScotterJSON/starline.svg)](https://github.com/qoomon/starlines)
+# UE_ScooterJSON [![starline](https://raw.githubusercontent.com/ScottKirvan/UE_ScooterJSON/refs/heads/starlines/ScottKirvan/UE_ScooterJSON/starline.svg)](https://github.com/qoomon/starlines)
 <div align="center">
 
   <img src="assets/media/logo.jpg" alt="logo" width="200" height="auto" />
-    <h1><a href="https://github.com/ScottKirvan/UE_ScotterJSON">ScottKirvan/UE_ScotterJSON</a></h1>
+    <h1><a href="https://github.com/ScottKirvan/UE_ScooterJSON">ScottKirvan/UE_ScooterJSON</a></h1>
   <h3>Nulla nobis dicta iste minus dolor repellendus aspernatur atque</h3>
   
   
 <!-- Badges -->
 <p>
-  <a href="https://github.com/ScottKirvan/UE_ScotterJSON/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/ScottKirvan/UE_ScotterJSON" alt="contributors" />
+  <a href="https://github.com/ScottKirvan/UE_ScooterJSON/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/ScottKirvan/UE_ScooterJSON" alt="contributors" />
   </a>
   <a href="">
-    <img src="https://img.shields.io/github/last-commit/ScottKirvan/UE_ScotterJSON" alt="last update" />
+    <img src="https://img.shields.io/github/last-commit/ScottKirvan/UE_ScooterJSON" alt="last update" />
   </a>
-  <a href="https://github.com/ScottKirvan/UE_ScotterJSON/network/members">
-    <img src="https://img.shields.io/github/forks/ScottKirvan/UE_ScotterJSON" alt="forks" />
+  <a href="https://github.com/ScottKirvan/UE_ScooterJSON/network/members">
+    <img src="https://img.shields.io/github/forks/ScottKirvan/UE_ScooterJSON" alt="forks" />
   </a>
-  <a href="https://github.com/ScottKirvan/UE_ScotterJSON/stargazers">
-    <img src="https://img.shields.io/github/stars/ScottKirvan/UE_ScotterJSON" alt="stars" />
+  <a href="https://github.com/ScottKirvan/UE_ScooterJSON/stargazers">
+    <img src="https://img.shields.io/github/stars/ScottKirvan/UE_ScooterJSON" alt="stars" />
   </a>
-  <a href="https://github.com/ScottKirvan/UE_ScotterJSON/issues/">
-    <img src="https://img.shields.io/github/issues/ScottKirvan/UE_ScotterJSON" alt="open issues" />
+  <a href="https://github.com/ScottKirvan/UE_ScooterJSON/issues/">
+    <img src="https://img.shields.io/github/issues/ScottKirvan/UE_ScooterJSON" alt="open issues" />
   </a>
-  <a href="https://github.com/ScottKirvan/UE_ScotterJSON/blob/main/LICENSE.md">
-    <img src="https://img.shields.io/github/license/ScottKirvan/UE_ScotterJSON.svg" alt="license" />
+  <a href="https://github.com/ScottKirvan/UE_ScooterJSON/blob/main/LICENSE.md">
+    <img src="https://img.shields.io/github/license/ScottKirvan/UE_ScooterJSON.svg" alt="license" />
   </a>
   <a href="https://discord.gg/TN6XJSNK5Y">
     <!--<img src="https://img.shields.io/discord/704680098577514527?style=flat-square&label=%F0%9F%92%AC%20discord&color=00ACD7">-->
@@ -35,15 +35,15 @@
 <h4>
     <a href="https://tinyurl.com/3vf7whyd">View Demo</a>
   <span> · </span>
-    <a href="https://github.com/ScottKirvan/UE_ScotterJSON/blob/main/README.md">Documentation</a>
+    <a href="https://github.com/ScottKirvan/UE_ScooterJSON/blob/main/README.md">Documentation</a>
   <span> · </span>
-    <a href="https://github.com/ScottKirvan/UE_ScotterJSON/issues/new?template=bug_report.md">Report Bug</a>
+    <a href="https://github.com/ScottKirvan/UE_ScooterJSON/issues/new?template=bug_report.md">Report Bug</a>
   <span> · </span>
-    <a href="https://github.com/ScottKirvan/UE_ScotterJSON/issues/new?template=feature_request.md">Request Feature</a>
+    <a href="https://github.com/ScottKirvan/UE_ScooterJSON/issues/new?template=feature_request.md">Request Feature</a>
   </h4>
 </div>
 
-**UE_ScotterJSON** is voluptatibus magni nemo est. Nulla nobis dicta iste minus dolor repellendus aspernatur atque. Earum expedita aut inventore tempora fugiat deleniti. Molestias minima nam expedita beatae totam ipsa reprehenderit animi. Occaecati quibusdam beatae ducimus voluptate ut doloribus vitae amet. Quia ut ut voluptate dignissimos adipisci dolorum rem.
+**UE_ScooterJSON** is voluptatibus magni nemo est. Nulla nobis dicta iste minus dolor repellendus aspernatur atque. Earum expedita aut inventore tempora fugiat deleniti. Molestias minima nam expedita beatae totam ipsa reprehenderit animi. Occaecati quibusdam beatae ducimus voluptate ut doloribus vitae amet. Quia ut ut voluptate dignissimos adipisci dolorum rem.
 
 ## Getting Started with This Template
 
@@ -82,7 +82,7 @@
 ## Repo Layout
 
 ```
-UE_ScotterJSON/
+UE_ScooterJSON/
 ├── .github/
 │   ├── gitignore-templates/    # Ready-to-use .gitignore files (Unreal, Unity, Python, Node, C++)
 │   ├── release-please/         # Release-Please configuration and version manifest
@@ -109,14 +109,14 @@ Usage
 
 Contributions / Contact
 -----------------------
-- Please [file an issue](https://github.com/ScottKirvan/UE_ScotterJSON/issues/new), or [grab a fork](https://github.com/ScottKirvan/UE_ScotterJSON/fork), hack away, and submit a [pull request](https://github.com/ScottKirvan/UE_ScotterJSON/pulls).
+- Please [file an issue](https://github.com/ScottKirvan/UE_ScooterJSON/issues/new), or [grab a fork](https://github.com/ScottKirvan/UE_ScooterJSON/fork), hack away, and submit a [pull request](https://github.com/ScottKirvan/UE_ScooterJSON/pulls).
 - Contact me at [linkedin.com/in/scottkirvan/](https://www.linkedin.com/in/scottkirvan/)
 - You can also contact me at my [discord](https://discord.gg/TN6XJSNK5Y) server, I'm cptvideo.
 
 Credits
 -------
-**[UE_ScotterJSON](https://github.com/ScottKirvan/UE_ScotterJSON)** — Copyright (c) 2025 [Scott Kirvan](https://github.com/ScottKirvan). [MIT License](LICENSE.md).
+**[UE_ScooterJSON](https://github.com/ScottKirvan/UE_ScooterJSON)** — Copyright (c) 2025 [Scott Kirvan](https://github.com/ScottKirvan). [MIT License](LICENSE.md).
 
-Project Link:  [UE_ScotterJSON](https://github.com/ScottKirvan/UE_ScotterJSON)  
+Project Link:  [UE_ScooterJSON](https://github.com/ScottKirvan/UE_ScooterJSON)  
 [CHANGELOG](notes/CHANGELOG.md)  
 [TODO](notes/TODO.md)

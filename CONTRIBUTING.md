@@ -1,6 +1,6 @@
-# Contributing to UE_ScotterJSON
+# Contributing to UE_ScooterJSON
 
-First off, thank you for considering contributing to UE_ScotterJSON! It's people like you that make this template better for everyone.
+First off, thank you for considering contributing to UE_ScooterJSON! It's people like you that make this template better for everyone.
 
 ## Code of Conduct
 
@@ -81,7 +81,7 @@ feat!: change template initialization to require manual trigger
 ## Project Structure
 
 ```
-UE_ScotterJSON/
+UE_ScooterJSON/
 ├── .github/
 │   ├── gitignore-templates/    # Ready-to-use .gitignore files
 │   ├── release-please/         # Release-Please config and version manifest

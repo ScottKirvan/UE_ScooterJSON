@@ -12,6 +12,9 @@ unchanged from ScooterUtils; the design is in that repo's `notes/dev/specs/json-
   `ScooterJSON.Compatibility` tests guard the names and the redirects.
 - Automation tests live in `Source/ScooterJSON/Private/Tests/`, with the path prefix
   `ScooterJSON.`. Build, test and packaging commands are in `CONTRIBUTING.md`.
+- An older ScooterUtils that still contains these nodes, including one installed in the
+  engine, breaks source builds: "Two headers with the same name is not allowed". Remove or
+  update it, or put a current ScooterUtils in the project so it takes priority.
 - User documentation is the VitePress site in `docs/` (build: `cd docs && npm ci && npx
   vitepress build`; it fails on dead links). Document behavior from the source, not from
   header comments: some are stale.

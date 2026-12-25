@@ -79,12 +79,11 @@ jobs:
     with:
       tag_name: ${{ needs.release-please.outputs.tag_name }}
       project_name: ${{ github.event.repository.name }}
-      # TODO: Replace with a one-sentence description of what this project does
-      project_context: "${{ github.event.repository.name }} is a project by ${{ github.repository_owner }}."
+      project_context: "${{ github.event.repository.name }} is an Unreal Engine plugin with Blueprint nodes for building and parsing JSON and for loading, saving and appending text files, in the editor and in packaged games."
       header: |
         ## ${{ github.event.repository.name }}
 
-        > TODO: Replace with your project tagline.
+        > JSON and text files in Unreal Engine Blueprints
 
         ---
       footer: |

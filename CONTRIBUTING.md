@@ -1,6 +1,6 @@
 # Contributing to UE_ScooterJSON
 
-First off, thank you for considering contributing to UE_ScooterJSON! It's people like you that make this template better for everyone.
+First off, thank you for considering contributing to UE_ScooterJSON! It's people like you that make this plugin better for everyone.
 
 ## Code of Conduct
 
@@ -17,8 +17,8 @@ Before creating bug reports, please check the existing issues to avoid duplicate
 - Describe the exact steps to reproduce the problem
 - Provide specific examples to demonstrate the steps
 - Describe the behavior you observed and what you expected to see
-- Include screenshots if applicable
-- Note your environment (OS, version, etc.)
+- Include screenshots or Output Log excerpts if applicable
+- Note your environment (OS, Unreal Engine version, plugin version)
 
 ### Suggesting Enhancements
 
@@ -55,28 +55,57 @@ This project uses [Conventional Commits](https://www.conventionalcommits.org/) w
 
 **Examples:**
 ```
-feat: add Rust .gitignore template
-fix: correct workflow trigger in docs.yml
+feat: add a Get Field Type node
+fix: keep non-ASCII text when appending to a file
 docs: update installation instructions
-feat!: change template initialization to require manual trigger
+feat!: rename Blueprint node categories
 ```
 
 > **Tip:** When in doubt between `feat:` and `fix:`, use `fix:` — it's the right call for corrections to existing behavior even when they close a tracked issue.
 
 ## Pull Request Process
 
-1. Update README.md if your change affects user-facing behavior
+1. Update the [User Guide](docs/guide/) if your change affects user-facing behavior
 2. CHANGELOG.md is updated automatically by Release-Please — do not edit it manually
 3. The PR will be merged once approved by a maintainer
 4. Your PR should pass all CI checks and have no merge conflicts
 
 ## Development Setup
 
-1. Fork and clone the repository
+1. Fork and clone the repository into the `Plugins` folder of an Unreal Engine C++ project (UE 5.4–5.8)
 2. Create a new branch for your feature or fix: `git checkout -b feat/your-feature origin/main`
-3. Make your changes
-4. Test by creating a new repository from your modified template fork and verifying the template-init workflow runs correctly
+3. Make your changes, with automation tests, and build the project
+4. Run the tests
 5. Submit a pull request
+
+### Building and testing from the command line
+
+Windows paths are shown. To build the host project's editor target, which also compiles the plugin in place:
+
+```
+"<UE_PATH>\Engine\Build\BatchFiles\Build.bat" <Project>Editor Win64 Development -Project="<path>\<Project>.uproject" -WaitMutex
+```
+
+To run the automation tests in `Source/ScooterJSON/Private/Tests/`:
+
+```
+"<UE_PATH>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "<path>\<Project>.uproject" -ExecCmds="Automation RunTests ScooterJSON;Quit" -TestExit="Automation Test Queue Empty" -unattended -nullrhi -nosplash -nosound -NoLiveCoding -abslog="<path>\test.log"
+```
+
+To package the plugin, keep the output path short because deep paths exceed Windows' 260-character limit:
+
+```
+"<UE_PATH>\Engine\Build\BatchFiles\RunUAT.bat" BuildPlugin -Plugin="<path>\ScooterJSON.uplugin" -Package="D:\sub\out" -TargetPlatforms=Win64 -Rocket
+```
+
+To work on the documentation site:
+
+```
+cd docs
+npm ci
+npx vitepress dev     # live preview
+npx vitepress build   # production build; fails on dead links
+```
 
 ## Project Structure
 
@@ -88,27 +117,26 @@ UE_ScooterJSON/
 │   └── workflows/              # GitHub Actions workflows
 ├── assets/
 │   └── media/                  # Images and logos
+├── Config/                     # Core Redirects from the old ScooterUtils paths
 ├── docs/                       # VitePress documentation site
 │   ├── .vitepress/             # VitePress config and theme
 │   └── index.md                # Docs home page
 ├── notes/                      # CHANGELOG, VERSION, TODO
+├── Source/
+│   └── ScooterJSON/            # Runtime module: the nodes and their automation tests
 ├── CLAUDE.md                   # AI agent context (optional)
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md             # This file
 ├── LICENSE.md
-└── README.md
+├── README.md
+└── ScooterJSON.uplugin         # Plugin descriptor
 ```
 
 > **Note:** Issue templates, PR templates, and funding config live in the org-level [`ScottKirvan/.github`](https://github.com/ScottKirvan/.github) repo and apply here automatically via GitHub's community health file fallback.
 
-## Testing Template Changes
+## Compatibility
 
-When making changes to the initialization or release workflows, test by:
-
-1. Creating a new repository from your modified template fork
-2. Verifying `template-init.yml` runs successfully and all repository references are updated
-3. Confirming the workflow deletes itself after completion
-4. Making a conventional commit and verifying Release-Please creates the expected PR
+Blueprints refer to these nodes by class, function, parameter, and enum value name, so renaming any of them breaks saved graphs. `Config/DefaultScooterJSON.ini` redirects the old ScooterUtils class and enum paths to this plugin; keep those entries permanently. `BuildPlugin` only packages that file because `Config/FilterPlugin.ini` lists it. The `ScooterJSON.Compatibility` tests guard both.
 
 ## Questions?
 

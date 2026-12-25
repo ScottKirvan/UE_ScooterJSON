@@ -1,12 +1,15 @@
-﻿---
+---
 layout: home
 
 hero:
   name: "UE_ScooterJSON"
-  text: "TODO - Short project headline"
-  tagline: TODO - Replace with your project tagline.
+  text: "JSON and text files in Blueprints"
+  tagline: Build, parse, load, and save JSON in Unreal Engine, no C++ required
   actions:
     - theme: brand
+      text: User Guide
+      link: /guide/
+    - theme: alt
       text: View on GitHub
       link: https://github.com/ScottKirvan/UE_ScooterJSON
     - theme: alt
@@ -14,17 +17,17 @@ hero:
       link: https://discord.gg/TN6XJSNK5Y
 
 features:
-  - icon: 🚀
-    title: Feature One
-    details: TODO - Describe your first key feature here.
+  - icon: 🧩
+    title: JSON Nodes
+    details: Create, parse, merge, and format JSON with simple nodes that work on plain strings.
 
-  - icon: 🛠️
-    title: Feature Two
-    details: TODO - Describe your second key feature here.
+  - icon: 💾
+    title: File IO Nodes
+    details: Load, save, and append text files in your project's folders or the user's Documents folder.
 
-  - icon: 📖
-    title: Feature Three
-    details: TODO - Describe your third key feature here.
+  - icon: 🎮
+    title: Works in Packaged Games
+    details: Use the same nodes in the editor and at runtime on Windows, macOS, Linux, and Android.
 ---
 
 <!-- Begin Sponsors -->

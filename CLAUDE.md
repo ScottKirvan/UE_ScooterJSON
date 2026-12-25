@@ -1,5 +1,25 @@
 # CLAUDE.md — UE_ScooterJSON
 
+An Unreal Engine plugin (UE 5.4–5.8) with one runtime module, `Source/ScooterJSON`, holding the
+JSON (`UJSONBlueprintLibrary`) and File IO (`UFileIO`) Blueprint nodes. The code moved here
+unchanged from ScooterUtils; the design is in that repo's `notes/dev/specs/json-plugin-split.md`.
+
+- `Config/DefaultScooterJSON.ini` holds Core Redirects from the old
+  `/Script/ScooterUtilsBPLibraryModule` paths. They are permanent: removing one breaks
+  Blueprints saved with the old plugin. `BuildPlugin` leaves `Config` out of the
+  package unless `Config/FilterPlugin.ini` lists the file, so check that it's in the output.
+- Class, function, parameter and enum value names are a compatibility contract. The
+  `ScooterJSON.Compatibility` tests guard the names and the redirects.
+- Automation tests live in `Source/ScooterJSON/Private/Tests/`, with the path prefix
+  `ScooterJSON.`. Build, test and packaging commands are in `CONTRIBUTING.md`.
+- User documentation is the VitePress site in `docs/` (build: `cd docs && npm ci && npx
+  vitepress build`; it fails on dead links). Document behavior from the source, not from
+  header comments: some are stale.
+- The nodes keep the **Scooter Utilities** Blueprint category they had in ScooterUtils.
+  `[Proposed — unconfirmed]`
+- `ScooterJSON.uplugin` leaves `EnabledByDefault` unset, so the plugin is on when installed in
+  a project's `Plugins` folder and off when installed in the engine. `[Proposed — unconfirmed]`
+
 ## Keeping This File Current
 
 This file is the primary context for any agent working in this repo — keep it accurate

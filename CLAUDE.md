@@ -1,4 +1,4 @@
-# CLAUDE.md — UE_ScotterJSON
+# CLAUDE.md — UE_ScooterJSON
 
 ## Keeping This File Current
 

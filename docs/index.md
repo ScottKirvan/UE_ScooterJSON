@@ -2,13 +2,13 @@
 layout: home
 
 hero:
-  name: "UE_ScotterJSON"
+  name: "UE_ScooterJSON"
   text: "TODO - Short project headline"
   tagline: TODO - Replace with your project tagline.
   actions:
     - theme: brand
       text: View on GitHub
-      link: https://github.com/ScottKirvan/UE_ScotterJSON
+      link: https://github.com/ScottKirvan/UE_ScooterJSON
     - theme: alt
       text: Discord
       link: https://discord.gg/TN6XJSNK5Y

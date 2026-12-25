@@ -1,4 +1,4 @@
-# CLAUDE.md — ScooterGitTemplate
+# CLAUDE.md — UE_ScotterJSON
 
 ## Keeping This File Current
 

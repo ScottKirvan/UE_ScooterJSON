@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/ScottKirvan/UE_ScooterJSON/compare/v1.0.0...v1.0.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* list the nodes under Scooter JSON instead of Scooter Utilities ([6577f3e](https://github.com/ScottKirvan/UE_ScooterJSON/commit/6577f3e85e151caf969fd09a9968e8db8c435b8f))
+* put the JSON nodes directly under Scooter JSON ([85c53de](https://github.com/ScottKirvan/UE_ScooterJSON/commit/85c53de7a805c72818c180851bcad6a475269ee1))
+
 ## 1.0.0 (2026-12-26)
 
 

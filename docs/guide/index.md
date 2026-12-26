@@ -15,7 +15,7 @@ The nodes live under the **Scooter Utilities** category in the Blueprint node br
 
 ## Supported Engine Versions
 
-Scooter JSON supports **Unreal Engine 5.4 through 5.9** on Windows, macOS, Linux, and Android.
+Scooter JSON supports **Unreal Engine 4.27 and 5.4 through 5.9** on Windows, macOS, Linux, and Android.
 
 ## Getting Started
 

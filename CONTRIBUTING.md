@@ -72,7 +72,7 @@ feat!: rename Blueprint node categories
 
 ## Development Setup
 
-1. Fork and clone the repository into the `Plugins` folder of an Unreal Engine C++ project (UE 5.4–5.9)
+1. Fork and clone the repository into the `Plugins` folder of an Unreal Engine C++ project (UE 4.27 or 5.4–5.9)
 2. Create a new branch for your feature or fix: `git checkout -b feat/your-feature origin/main`
 3. Make your changes, with automation tests, and build the project
 4. Run the tests
@@ -86,7 +86,7 @@ Windows paths are shown. To build the host project's editor target, which also c
 "<UE_PATH>\Engine\Build\BatchFiles\Build.bat" <Project>Editor Win64 Development -Project="<path>\<Project>.uproject" -WaitMutex
 ```
 
-To run the automation tests in `Source/ScooterJSON/Private/Tests/`:
+To run the automation tests in `Source/ScooterJSON/Private/Tests/` (on UE 4.27, the executable is `UE4Editor-Cmd.exe`):
 
 ```
 "<UE_PATH>\Engine\Binaries\Win64\UnrealEditor-Cmd.exe" "<path>\<Project>.uproject" -ExecCmds="Automation RunTests ScooterJSON;Quit" -TestExit="Automation Test Queue Empty" -unattended -nullrhi -nosplash -nosound -NoLiveCoding -abslog="<path>\test.log"

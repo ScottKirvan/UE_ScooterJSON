@@ -5,9 +5,14 @@
   "changelog-path": "notes/CHANGELOG.md",
   "packages": {
     ".": {
-      "initial-version": "0.0.0",
+      "initial-version": "1.0.0",
       "extra-files": [
-        "notes/VERSION.md"
+        "notes/VERSION.md",
+        {
+          "type": "json",
+          "path": "ScooterJSON.uplugin",
+          "jsonpath": "$.VersionName"
+        }
       ]
     }
   }

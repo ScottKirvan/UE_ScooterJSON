@@ -91,7 +91,7 @@ Features
 
 Installation
 ------------
-Supported Unreal Engine versions: **5.4–5.8**, on Windows, macOS, Linux, and Android.
+Supported Unreal Engine versions: **5.4–5.9**, on Windows, macOS, Linux, and Android.
 
 1. Create a new Unreal C++ project, or open an existing one.
 2. Create a `Plugins` folder in your project directory.

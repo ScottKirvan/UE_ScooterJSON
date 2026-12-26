@@ -1,6 +1,6 @@
 # CLAUDE.md — UE_ScooterJSON
 
-An Unreal Engine plugin (UE 5.4–5.8) with one runtime module, `Source/ScooterJSON`, holding the
+An Unreal Engine plugin (UE 5.4–5.9) with one runtime module, `Source/ScooterJSON`, holding the
 JSON (`UJSONBlueprintLibrary`) and File IO (`UFileIO`) Blueprint nodes. The code moved here
 unchanged from ScooterUtils; the design is in that repo's `notes/dev/specs/json-plugin-split.md`.
 
@@ -15,6 +15,12 @@ unchanged from ScooterUtils; the design is in that repo's `notes/dev/specs/json-
 - An older ScooterUtils that still contains these nodes, including one installed in the
   engine, breaks source builds: "Two headers with the same name is not allowed". Remove or
   update it, or put a current ScooterUtils in the project so it takes priority.
+- A release builds `ScooterJSON-UE<version>-Win64.zip` for each engine version in the
+  `ue_version` matrix in `.github/workflows/release.yml`. It needs a self-hosted runner
+  labelled `windows` and `unreal` registered to this repo, with the engines under
+  `D:\bin\Epic Games\UE_5.x`. Release-Please updates `VersionName`; the workflow sets the
+  integer `Version`. When adding an engine version, update the matrix, `README.md`,
+  `CONTRIBUTING.md`, `docs/guide/index.md` and this file.
 - User documentation is the VitePress site in `docs/` (build: `cd docs && npm ci && npx
   vitepress build`; it fails on dead links). Document behavior from the source, not from
   header comments: some are stale.

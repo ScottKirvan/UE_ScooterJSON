@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"Version": 1,
+	"Version": 1000000,
 	"VersionName": "1.0.0",
 	"FriendlyName": "Scooter JSON",
 	"Description": "Blueprint nodes for JSON and text files, for the editor and packaged games",

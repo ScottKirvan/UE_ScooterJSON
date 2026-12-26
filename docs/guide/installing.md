@@ -2,6 +2,16 @@
 
 How to add Scooter JSON to your Unreal Engine project.
 
+## Installing a Release
+
+Each release has a Windows build for every supported engine version, which also works in Blueprint-only projects.
+
+1. Download the `.zip` file for your engine version from the [latest release](https://github.com/ScottKirvan/UE_ScooterJSON/releases/latest), for example `ScooterJSON-UE5.8-Win64.zip`.
+
+2. Create a `Plugins/ScooterJSON` folder in your project directory, and unzip the file into it.
+
+3. Open the project.
+
 ## Installing from Source
 
 1. Open an existing Unreal C++ project, or create a new one.

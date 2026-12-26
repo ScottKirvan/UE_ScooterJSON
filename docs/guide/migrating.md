@@ -2,7 +2,7 @@
 
 How to keep Blueprints and C++ code working now that the JSON and File IO nodes are in their own plugin.
 
-The nodes used to be part of [Scooter Utilities](https://github.com/ScottKirvan/ScooterUtils). They work exactly as they did there, with the same names, pins, and category.
+The nodes used to be part of [Scooter Utilities](https://github.com/ScottKirvan/ScooterUtils). They work exactly as they did there, with the same names and pins. In the Blueprint node browser, they're now under **Scooter JSON** instead of **Scooter Utilities**.
 
 ## Updating Blueprints
 

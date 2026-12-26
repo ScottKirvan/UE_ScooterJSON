@@ -2,7 +2,7 @@
 
 Load, save, and append text files from Blueprints.
 
-**Category:** **Scooter Utilities** > **File IO**
+**Category:** **Scooter JSON** > **File IO**
 
 The File IO nodes are simple text file helpers. Every node takes a location that picks the base directory, and a file name relative to that directory.
 

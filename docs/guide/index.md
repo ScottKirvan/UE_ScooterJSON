@@ -11,7 +11,7 @@ An overview of Scooter JSON, a set of Blueprint nodes for JSON and text files.
 | [JSON](./blueprint-nodes/json/) | Build, parse, and modify JSON strings. |
 | [File IO](./blueprint-nodes/file-io) | Load, save, and append text files in the project's `Saved` or `Content` folders, or the user's Documents folder. |
 
-The nodes live under the **Scooter Utilities** category in the Blueprint node browser. **Right-click** in a graph and search for **json** or **file** to find them. You can also call the same functions from [C++](./cpp/) and [Python](./python).
+The nodes live under the **Scooter JSON** category in the Blueprint node browser. **Right-click** in a graph and search for **json** or **file** to find them. You can also call the same functions from [C++](./cpp/) and [Python](./python).
 
 ## Supported Engine Versions
 

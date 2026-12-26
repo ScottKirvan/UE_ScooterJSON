@@ -102,7 +102,7 @@ See [Installing and Enabling](docs/guide/installing.md) for more.
 
 Usage
 -----
-Find the nodes under the **Scooter Utilities** category in the Blueprint node browser. **Right-click** in a graph and search for **json** or **file**.
+Find the nodes under the **Scooter JSON** category in the Blueprint node browser. **Right-click** in a graph and search for **json** or **file**.
 
 From C++, add `ScooterJSON` to your module's dependencies and include `JSONBlueprintLibrary.h` or `FileIO.h`. See the [C++ Reference](docs/guide/cpp/index.md).
 

@@ -4,6 +4,8 @@ An Unreal Engine plugin (UE 5.4–5.9) with one runtime module, `Source/ScooterJ
 JSON (`UJSONBlueprintLibrary`) and File IO (`UFileIO`) Blueprint nodes. The code moved here
 unchanged from ScooterUtils; the design is in that repo's `notes/dev/specs/json-plugin-split.md`.
 
+- Design specs live in `notes/dev/specs/`. `json-node-redesign.md` is the draft plan for more consistent
+  JSON nodes (#4, #5, #6); nothing in it is built yet.
 - `Config/DefaultScooterJSON.ini` holds Core Redirects from the old
   `/Script/ScooterUtilsBPLibraryModule` paths. They are permanent: removing one breaks
   Blueprints saved with the old plugin. `BuildPlugin` leaves `Config` out of the

@@ -2,7 +2,7 @@
 
 Reference for the nodes that validate JSON and read values out of it.
 
-**Category:** **Scooter JSON** > **JSON** > **Parsing**
+**Category:** **Scooter JSON** > **Parsing**
 
 Parsing nodes read and extract data from JSON strings. The getter nodes return **true** when they find the field, and put the value on an output pin.
 

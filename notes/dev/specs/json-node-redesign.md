@@ -55,7 +55,7 @@ Changes to `UJSONBlueprintLibrary` that keep every existing Blueprint graph and 
 
 ### New class
 
-`[Proposed — unconfirmed]` A new exported class `USUJSONLibrary` (`Public/SUJSONLibrary.h`, `Private/SUJSONLibrary.cpp`), using the `SU` prefix of ScooterUtils' `USUDebugPrint`. That prefix may no longer fit now that the nodes are in their own plugin; see [Open Questions](#open-questions). It goes in the existing categories, **Scooter Utilities > JSON > Creation** and **> Parsing**. A new class lets the new nodes reuse clear names, such as **Remove Field** and **Merge JSON**, without clashing with the old C++ symbols.
+`[Proposed — unconfirmed]` A new exported class `USUJSONLibrary` (`Public/SUJSONLibrary.h`, `Private/SUJSONLibrary.cpp`), using the `SU` prefix of ScooterUtils' `USUDebugPrint`. That prefix may no longer fit now that the nodes are in their own plugin; see [Open Questions](#open-questions). It goes in the existing categories, **Scooter JSON > JSON > Creation** and **> Parsing**. A new class lets the new nodes reuse clear names, such as **Remove Field** and **Merge JSON**, without clashing with the old C++ symbols.
 
 ### Uniform rules
 
@@ -117,8 +117,8 @@ Typed array getters succeed only if the field is an array **and every element** 
 
 ### Deprecating the old nodes
 
-- Each `UJSONBlueprintLibrary` UFUNCTION gets `meta = (DeprecatedFunction, DeprecationMessage = "...")`, naming its replacement. For example: `"Use Add String Field, Add Number Field, or Add Boolean Field (Scooter Utilities > JSON)."` Existing graphs keep working and show a compile warning. The old nodes leave the node browser.
-- The old class's category becomes **Scooter Utilities > JSON (Deprecated)**. Changing a category is safe.
+- Each `UJSONBlueprintLibrary` UFUNCTION gets `meta = (DeprecatedFunction, DeprecationMessage = "...")`, naming its replacement. For example: `"Use Add String Field, Add Number Field, or Add Boolean Field (Scooter JSON > JSON)."` Existing graphs keep working and show a compile warning. The old nodes leave the node browser.
+- The old class's category becomes **Scooter JSON > JSON (Deprecated)**. Changing a category is safe.
 - C++ declarations get `UE_DEPRECATED(<plugin version>, "...")` so C++ callers see compiler warnings too. **Verify** that UHT accepts `UE_DEPRECATED` on these UFUNCTION declarations in UE 5.4–5.9 before relying on it.
 - Old implementations stay byte-for-byte in behavior. Don't route them through the new code if that would change any result.
 
@@ -146,7 +146,7 @@ Typed array getters succeed only if the field is an array **and every element** 
 - Given `Add Number Field("not json", "x", 1)`, then **JSON String Out** is `not json` and **Success** is `false`.
 - Given `{"n":"12"}`, then **Get Number Field**(`n`) gives **Success** `false` and **Value** `0`.
 - Given `{"a":[1,"two"]}`, then **Get Number Array Field**(`a`) gives **Success** `false` and an empty **Values**.
-- The node browser shows only the new nodes under **Scooter Utilities > JSON**.
+- The node browser shows only the new nodes under **Scooter JSON > JSON**.
 
 ## Phase 3 — Remove the deprecated nodes (future major release)
 

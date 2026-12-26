@@ -34,7 +34,7 @@ public:
      * - OutString will contain the file contents
      * - OutFilePath might be "C:/MyGame/Saved/SaveGame/PlayerData.txt"
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter Utilities|File IO",
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|File IO",
               meta = (ToolTip = "Reads a text file's contents into a string",
                      Keywords = "load,read,text,file,string,disk"))
     static bool LoadFileToString(EFileLocation LoadLocation, FString FileName, FString &OutString, FString &OutFilePath);
@@ -54,7 +54,7 @@ public:
      *
      * @warning Overwrites existing files without confirmation
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter Utilities|File IO")
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|File IO")
     static bool SaveTextToFile(
         EFileLocation SaveLocation,
         const FString &FileName,
@@ -76,7 +76,7 @@ public:
      *
      * @note Creates parent directories automatically if they don't exist
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter Utilities|File IO")
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|File IO")
     static bool AppendTextToFile(
         EFileLocation SaveLocation,
         const FString &FileName,

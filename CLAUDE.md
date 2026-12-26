@@ -25,8 +25,8 @@ unchanged from ScooterUtils; the design is in that repo's `notes/dev/specs/json-
 - User documentation is the VitePress site in `docs/` (build: `cd docs && npm ci && npx
   vitepress build`; it fails on dead links). Document behavior from the source, not from
   header comments: some are stale.
-- The nodes keep the **Scooter Utilities** Blueprint category they had in ScooterUtils.
-  `[Proposed — unconfirmed]`
+- The nodes' top-level Blueprint category is **Scooter JSON**, not the **Scooter Utilities** they
+  had in ScooterUtils.
 - `ScooterJSON.uplugin` leaves `EnabledByDefault` unset, so the plugin is on when installed in
   a project's `Plugins` folder and off when installed in the engine. `[Proposed — unconfirmed]`
 

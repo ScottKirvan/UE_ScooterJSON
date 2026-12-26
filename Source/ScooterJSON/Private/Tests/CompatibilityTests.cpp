@@ -11,14 +11,15 @@ IMPLEMENT_SIMPLE_AUTOMATION_TEST(FScooterJSONRedirectsTest, "ScooterJSON.Compati
 
 bool FScooterJSONRedirectsTest::RunTest(const FString& Parameters)
 {
-	const TPair<const TCHAR*, const UObject*> Moved[] = {
-		{TEXT("JSONBlueprintLibrary"), UJSONBlueprintLibrary::StaticClass()},
-		{TEXT("FileIO"), UFileIO::StaticClass()},
-		{TEXT("EJSONFieldType"), StaticEnum<EJSONFieldType>()},
-		{TEXT("EJSONArrayType"), StaticEnum<EJSONArrayType>()},
-		{TEXT("EFileLocation"), StaticEnum<EFileLocation>()},
+	using FMovedType = TPair<const TCHAR*, const UObject*>;
+	const FMovedType Moved[] = {
+		FMovedType(TEXT("JSONBlueprintLibrary"), UJSONBlueprintLibrary::StaticClass()),
+		FMovedType(TEXT("FileIO"), UFileIO::StaticClass()),
+		FMovedType(TEXT("EJSONFieldType"), StaticEnum<EJSONFieldType>()),
+		FMovedType(TEXT("EJSONArrayType"), StaticEnum<EJSONArrayType>()),
+		FMovedType(TEXT("EFileLocation"), StaticEnum<EFileLocation>()),
 	};
-	for (const TPair<const TCHAR*, const UObject*>& Type : Moved)
+	for (const FMovedType& Type : Moved)
 	{
 		const FString OldPath = FString(TEXT("/Script/ScooterUtilsBPLibraryModule.")) + Type.Key;
 		TestEqual(OldPath + TEXT(" new location"), Type.Value->GetPathName(), FString(TEXT("/Script/ScooterJSON.")) + Type.Key);

@@ -55,16 +55,17 @@ bool FScooterJSONFileMissingTest::RunTest(const FString& Parameters)
 	const FString Name = FString(TestFolder) / TEXT("missing.txt");
 	AddExpectedError(TEXT("Failed to load file from"), EAutomationExpectedErrorFlags::Contains, 3);
 
-	const TPair<EFileLocation, FString> Locations[] = {
-		{EFileLocation::ProjectSaved, FPaths::ProjectSavedDir()},
-		{EFileLocation::ProjectContent, FPaths::ProjectContentDir()},
+	using FLocation = TPair<EFileLocation, FString>;
+	const FLocation Locations[] = {
+		FLocation(EFileLocation::ProjectSaved, FPaths::ProjectSavedDir()),
+		FLocation(EFileLocation::ProjectContent, FPaths::ProjectContentDir()),
 #if PLATFORM_ANDROID
-		{EFileLocation::UserDocuments, TEXT("/storage/emulated/0/Documents/")},
+		FLocation(EFileLocation::UserDocuments, TEXT("/storage/emulated/0/Documents/")),
 #else
-		{EFileLocation::UserDocuments, FPlatformProcess::UserDir()},
+		FLocation(EFileLocation::UserDocuments, FPlatformProcess::UserDir()),
 #endif
 	};
-	for (const TPair<EFileLocation, FString>& Location : Locations)
+	for (const FLocation& Location : Locations)
 	{
 		FString Text, Path;
 		TestFalse(TEXT("Loading a missing file fails"), UFileIO::LoadFileToString(Location.Key, Name, Text, Path));

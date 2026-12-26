@@ -2,7 +2,7 @@
 
 Create, parse, and manipulate JSON data in Blueprints.
 
-**Category:** **Scooter JSON** > **JSON**
+**Category:** **Scooter JSON**
 
 JSON (JavaScript Object Notation) is the closest thing there is to a universal language for storing and sending data. Think of it as a super-organized notebook where you can write down anything: numbers, text, lists, even nested structures. The JSON nodes give you simple Blueprint building blocks for working with it, with no C++ or complicated APIs required.
 

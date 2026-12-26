@@ -47,7 +47,7 @@ public:
      * @param Value The value as a string (will be converted based on FieldType)
      * @return Updated JSON string
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString AddField(EJSONFieldType FieldType, const FString &JSONString, const FString &FieldName, const FString &Value);
 
     /**
@@ -58,7 +58,7 @@ public:
      * @param Values The array values as strings (will be converted based on ArrayType)
      * @return Updated JSON string
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString AddArrayField(EJSONArrayType ArrayType, const FString &JSONString, const FString &FieldName, const TArray<FString> &Values);
 
     /**
@@ -68,7 +68,7 @@ public:
      * @param NestedJSON The nested JSON string to add
      * @return Updated JSON string
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString AddObjectField(const FString &JSONString, const FString &FieldName, const FString &NestedJSON);
 
     /**
@@ -77,7 +77,7 @@ public:
      * @param FieldName The field name to add
      * @return Updated JSON string
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString AddNullField(const FString &JSONString, const FString &FieldName);
 
     /**
@@ -87,7 +87,7 @@ public:
      * @param bSuccess Whether the field was successfully removed
      * @return Updated JSON string
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString RemoveField(const FString &JSONString, const FString &FieldName, bool &bSuccess);
 
     /**
@@ -96,7 +96,7 @@ public:
      * @param JSONString2 The second JSON string (to merge in)
      * @return Merged JSON string
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString MergeJSON(const FString &JSONString1, const FString &JSONString2);
 
     /**
@@ -104,7 +104,7 @@ public:
      * @param JSONString The JSON string to format
      * @return Formatted JSON string
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString PrettyPrintJSON(const FString &JSONString);
 
     // ========== JSON Parsing Functions ==========
@@ -114,7 +114,7 @@ public:
      * @param JSONString The JSON string to validate
      * @return True if valid, false otherwise
      */
-    UFUNCTION(BlueprintPure, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintPure, Category = "Scooter JSON|Parsing")
     static bool IsValidJSON(const FString &JSONString);
 
     /**
@@ -123,7 +123,7 @@ public:
      * @param FieldName The field name to look for
      * @return True if field exists, false otherwise
      */
-    UFUNCTION(BlueprintPure, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintPure, Category = "Scooter JSON|Parsing")
     static bool HasField(const FString &JSONString, const FString &FieldName);
 
     /**
@@ -132,7 +132,7 @@ public:
      * @param FieldName The field name to check
      * @return True if field exists and is null, false otherwise
      */
-    UFUNCTION(BlueprintPure, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintPure, Category = "Scooter JSON|Parsing")
     static bool IsFieldNull(const FString &JSONString, const FString &FieldName);
 
     /**
@@ -142,7 +142,7 @@ public:
      * @param OutValue The retrieved string value
      * @return True if field exists and is a string, false otherwise
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Parsing")
     static bool GetStringField(const FString &JSONString, const FString &FieldName, FString &OutValue);
 
     /**
@@ -152,7 +152,7 @@ public:
      * @param OutValue The retrieved numeric value
      * @return True if field exists and is a number, false otherwise
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Parsing")
     static bool GetNumberField(const FString &JSONString, const FString &FieldName, float &OutValue);
 
     /**
@@ -162,7 +162,7 @@ public:
      * @param OutValue The retrieved boolean value
      * @return True if field exists and is a boolean, false otherwise
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Parsing")
     static bool GetBooleanField(const FString &JSONString, const FString &FieldName, bool &OutValue);
 
     /**
@@ -173,7 +173,7 @@ public:
      * @param OutValues The retrieved array values as strings
      * @return True if field exists and is an array, false otherwise
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Parsing")
     static bool GetArrayField(EJSONArrayType ArrayType, const FString &JSONString, const FString &FieldName, TArray<FString> &OutValues);
 
     /**
@@ -183,7 +183,7 @@ public:
      * @param OutJSON The retrieved nested JSON string
      * @return True if field exists and is an object, false otherwise
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Parsing", meta = (DisplayName = "Get Object Field"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Parsing", meta = (DisplayName = "Get Object Field"))
     static bool GetObjectField(const FString &JSONString, const FString &FieldName, FString &OutJSON);
 
     /**
@@ -192,7 +192,7 @@ public:
      * @param OutFieldNames Array of all field names in the JSON object
      * @return True if successful, false otherwise
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Parsing")
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Parsing")
     static bool GetAllFieldNames(const FString &JSONString, TArray<FString> &OutFieldNames);
 
     /**
@@ -200,6 +200,6 @@ public:
      * @param JSONString The JSON string to minify
      * @return Minified JSON string (compact, no whitespace)
      */
-    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
+    UFUNCTION(BlueprintCallable, Category = "Scooter JSON|Creation", meta = (ReturnDisplayName = "JSON String Out"))
     static FString MinifyJSON(const FString &JSONString);
 };

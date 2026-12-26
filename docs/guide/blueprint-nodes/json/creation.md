@@ -2,7 +2,7 @@
 
 Reference for the nodes that build and modify JSON strings.
 
-**Category:** **Scooter JSON** > **JSON** > **Creation**
+**Category:** **Scooter JSON** > **Creation**
 
 Creation nodes build JSON from scratch or modify existing JSON. Each one takes a JSON string and returns an updated copy through its **JSON String Out** pin, so you can chain them together to build complex structures. The output is compact JSON on a single line. Use [Pretty Print JSON](#pretty-print-json) when you want it readable.
 
